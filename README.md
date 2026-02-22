@@ -2,7 +2,7 @@
 
 **Student:** Aditya Kumar  
 **Roll Number:** 1024170314  
-**Batch:** 2q32  
+**Batch:** 2Q32  
 **Assignment:** Assignment 4 - Version Control with Git for ML Projects
 
 ---
